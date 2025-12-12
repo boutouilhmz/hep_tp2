@@ -1,0 +1,55 @@
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Database configuration (if contains sensitive data)
+# config/database.php
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Upload directories (if any)
+uploads/
+files/
+
+# Cache directories
+cache/
+tmp/
+
+# Logs directory
+logs/
+*.log
+
+# Node modules (if using any JS tools)
+node_modules/
+
+# Composer vendor (if using Composer)
+vendor/
+
+# Local development files
+local_config.php
+test_*.php
+debug.php
