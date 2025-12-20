@@ -83,7 +83,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
         <div class="container">
             <a class="navbar-brand" href="dashboard.php">
-                <img src="../hep.png" alt="HEP Logo" style="height: 30px; margin-right: 10px;">
+                <img src="../vpi.webp" alt="HEP Logo" style="height: 30px; margin-right: 10px;">
                 <i class="fas fa-tachometer-alt"></i> Dashboard Admin
             </a>
             <div class="navbar-nav ms-auto">

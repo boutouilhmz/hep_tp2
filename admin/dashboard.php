@@ -35,7 +35,7 @@ $recentSubmissions = $stmt->fetchAll(PDO::FETCH_ASSOC);
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
         <div class="container">
             <a class="navbar-brand" href="#">
-                <img src="../hep.png" alt="HEP Logo" style="height: 30px; margin-right: 10px;">
+                <img src="../vpi.webp" alt="VPI Logo" style="height: 30px; margin-right: 10px;">
             </a>
             <div class="navbar-nav ms-auto">
                 <span class="navbar-text me-3">

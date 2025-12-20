@@ -98,7 +98,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 <div class="col-md-4">
                 <div class="card shadow">
                     <div class="card-header bg-dark text-white text-center">
-                        <img src="../hep.png" alt="HEP Logo" style="height: 50px; margin-bottom: 10px;">
+                        <img src="../vpi.webp" alt="VPI Logo" style="height: 50px; margin-bottom: 10px;">
                         <h3><i class="fas fa-lock"></i> Connexion Admin</h3>
                     </div>
                     <div class="card-body">

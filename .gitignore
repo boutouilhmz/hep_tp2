@@ -52,4 +52,8 @@ vendor/
 # Local development files
 local_config.php
 test_*.php
-debug.php
+debug.php#
+ Image files to ignore
+VPI.html
+vpi.png
+vpi.webp

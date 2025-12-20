@@ -13,7 +13,7 @@
             <div class="col-md-6">
                 <div class="card shadow">
                     <div class="card-header bg-success text-white text-center">
-                        <img src="hep.png" alt="HEP Logo" style="height: 60px; margin-bottom: 10px;">
+                        <img src="vpi.webp" alt="VPI Logo" style="height: 60px; margin-bottom: 10px;">
                         <h3><i class="fas fa-check-circle"></i> Inscription réussie</h3>
                     </div>
                     <div class="card-body text-center">

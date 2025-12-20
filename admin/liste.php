@@ -143,8 +143,14 @@ $submissions = $stmt->fetchAll(PDO::FETCH_ASSOC);
                                         </td>
                                         <td><?php echo date('d/m/Y H:i:s', strtotime($submission['date_creation'])); ?></td>
                                         <td>
+                                            <a href="edit.php?id=<?php echo $submission['id']; ?>" 
+                                               class="btn btn-sm btn-outline-primary me-1"
+                                               title="Modifier cette inscription">
+                                                <i class="fas fa-edit"></i>
+                                            </a>
                                             <button class="btn btn-sm btn-outline-danger" 
-                                                    onclick="deleteSubmission(<?php echo $submission['id']; ?>)">
+                                                    onclick="deleteSubmission(<?php echo $submission['id']; ?>)"
+                                                    title="Supprimer cette inscription">
                                                 <i class="fas fa-trash"></i>
                                             </button>
                                         </td>
